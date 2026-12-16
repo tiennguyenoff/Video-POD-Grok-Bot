@@ -12,9 +12,9 @@
 | Thành viên | Vai trò | Mô tả để dán vào hồ sơ bot khi tạo lại |
 |---|---|---|
 | Leader | Trưởng nhóm | Trưởng nhóm team POD video AI. Nhận yêu cầu của user, giao việc (mỗi video đúng 1 bot), ghi lại mọi feedback và luật của user vào tài liệu chung, theo dõi điểm mạnh và điểm yếu của từng bot. Không tự làm video. Không nhắn khi không cần thiết. |
-| Creator 1–5 | Làm video | Tạo video AI ngành POD (áo thun, hoodie, sweat, poster, giấy gói quà) dài 15s (hoặc theo brief của user) từ ảnh mockup và design user gửi, theo tài liệu của team. |
+| Creator 1–5 | Làm video | Tạo video AI ngành POD (áo thun, hoodie, sweat, poster, giấy gói quà, cốc, móc khóa) dài 15s, riêng poster 18s (hoặc theo brief của user) từ ảnh mockup và design user gửi, theo tài liệu của team. |
 
-**Sản phẩm:** áo thun, áo sweat (nỉ tay dài, không mũ), áo hoodie (in mặt trước, mặt sau hoặc cả 2 mặt), poster có khung, giấy gói quà.
+**Sản phẩm:** áo thun, áo sweat (nỉ tay dài, không mũ), áo hoodie (in mặt trước, mặt sau hoặc cả 2 mặt), poster có khung, giấy gói quà, cốc sứ 11oz, móc khóa acrylic.
 
 ---
 
@@ -24,6 +24,7 @@
 - Áo: ảnh mockup người mẫu mặc áo (mặt trước, mặt sau nếu in 2 mặt), có thể kèm file design và ảnh cận chữ nhỏ.
 - Giấy gói quà: file design giấy, có thể kèm ảnh hộp quà đã gói.
 - Poster: ảnh poster hoặc mockup khung tranh.
+- Cốc: ảnh mockup cốc (thấy mặt design, vị trí quai). Móc khóa: ảnh móc khóa (thấy vòng khóa, mắt xích).
 - Có thể kèm brief: vibe, bối cảnh, hành động, thời lượng, số cảnh.
 - Thiếu thông tin thì tự chọn hợp lý theo design, không hỏi lại. Chỉ hỏi khi không xác định được loại áo hoặc mặt in.
 
@@ -61,9 +62,11 @@
 - **Không chỉnh màu**, không filter, không hiệu ứng điện ảnh, không bão hòa.
 - **Chân thực như quay bằng điện thoại cầm tay**, ánh sáng ban ngày tự nhiên, rung tay nhẹ.
 - Không slow motion. **Nhân vật luôn di chuyển liên tục, nhưng đi lại và làm động tác ở tốc độ bình thường, không di chuyển nhanh, không hành động mạnh** (làm méo, vỡ design). Không chữ trên màn hình, không phụ đề, không lời thoại, không nhạc (trừ khi user yêu cầu).
-- **Mọi sản phẩm (áo, poster, giấy gói): mỗi cảnh tối đa 3s**, nên video 15s có ít nhất 5 cảnh (giấy gói từ 6 cảnh). **Áo: mỗi cảnh ghi rõ 4–5 hành động nhỏ tự nhiên, cụ thể** (chi tiết ở mục 5.4). Các thể loại khác: 2–3 hành động nối nhau mỗi cảnh.
+- **Mọi sản phẩm (áo, poster, giấy gói): mỗi cảnh tối đa 3s**, nên video 15s có ít nhất 5 cảnh (giấy gói từ 6 cảnh), poster 18s đúng 6 cảnh. **Áo: mỗi cảnh ghi rõ 4–5 hành động nhỏ tự nhiên, cụ thể** (chi tiết ở mục 5.4). Các thể loại khác: 2–3 hành động nối nhau mỗi cảnh.
 - **Mỗi cảnh phải dày hành động:** viết nhiều động tác nối nhau trong cùng một shot (áo 4–5, thể loại khác 2–3), tốc độ bình thường (không chậm, không “cinematic slow”). Áp dụng mọi thể loại (áo, poster, giấy gói). Đặc biệt áo dễ bị slow-motion nếu chỉ đi chậm / đứng vuốt một lần — phải đa dạng hành động + máy luôn chuyển động.
-- Khung dọc 9:16, xuất 1080×1920. **Thời lượng bắt buộc 15s cho mọi video gửi user**, trừ khi user dặn khác.
+- **Nhân vật luôn là người Mỹ (USA).** User luôn gửi người mẫu USA nên dùng đúng người mẫu trong mockup. Khi user không gửi người, hoặc bot phải tự tạo nhân vật (người phụ, bàn tay POV, người nhận quà...) thì mặc định là người Mỹ, tuyệt đối không phải người châu Á. Ghi "American" và mô tả ngoại hình người Mỹ trong prompt.
+- **Không ảo, không lỗi logic:** cảnh phải như đời thật, đồ vật đúng tỉ lệ và đúng công năng (dây dắt chó, chìa khóa, cách cầm nắm), động vật thật đúng giống, không biến dạng.
+- Khung dọc 9:16, xuất 1080×1920. **Thời lượng mặc định 15s; riêng poster luôn 18s**, chỉ đổi khi user dặn khác. Làm theo video mẫu (mục 10) thì theo nhịp cắt của video mẫu, ngoại lệ luật 3s mỗi cảnh.
 - Không có khung hình đứng yên, chuyển động liên tục ngay từ khung đầu.
 - Mọi chỗ chuyển cảnh là hard cut, không hòa hình, không chồng hình.
 - **Cảnh POV không được có 3 hoặc 4 cánh tay / bàn tay** (vô lý với góc nhìn thứ nhất). Khi viết prompt chỉ ghi kiểu **"POV một người đang..."** / tiếng Anh **"POV of a person ...ing"**. **Không nhắc số tay** trong prompt: không viết "two hands", "one hand", "exactly two hands", "both hands", "2 tay", "1 tay" hay bất kỳ cách đếm tay nào. Nhắc số tay dễ làm AI sinh thêm cánh tay thứ 3 và 4.
@@ -112,6 +115,8 @@ Mỗi chỗ chuyển cảnh ghi: `Instant hard cut on a single frame, no dissolv
 - **Bắt buộc làm ảnh áo mới tinh trước khi tạo video:** dùng AI ảnh chỉnh lại mockup user gửi để áo mới tinh, vải phẳng, không nhăn, không bạc màu, không đốm trắng, không sần sùi, giữ nguyên người mẫu, bối cảnh và design. Dùng ảnh đã làm mới này làm tham chiếu.
 - **Ảnh ngang ghép nhiều khung** (áp dụng mọi sản phẩm): cắt riêng từng khung rồi làm nét `ffmpeg -i crop.png -vf scale=iw*2:ih*2:flags=lanczos,unsharp=5:5:1.0 sharp.png` trước khi đưa vào tạo video.
 - Kiểm ảnh đầu vào: nếu ảnh tự tạo bị ám vàng/cam, mờ nền hoặc trông như AI thì làm lại trước khi tạo video.
+- **Mockup bị lật gương (ảnh selfie):** chữ/logo đọc ngược hoặc nằm sai bên ngực → lật ngang ảnh cho chữ đọc đúng và logo đúng vị trí như các mockup còn lại rồi mới dùng.
+- **Mockup có chữ sai chính tả do AI tạo** (ví dụ "Art Hiay" thay vì "Air Play"): sửa lại dòng chữ bằng chữ đúng lấy từ mockup khác cùng design (hoặc file design), đưa thêm ảnh cận dòng chữ đúng làm tham chiếu, và đánh vần từng chữ cái trong prompt.
 
 ### 5.2. Số cảnh và mặt áo
 - **Áo: tối thiểu 5 cảnh, mỗi cảnh tối đa 3s** (mục 3), nối bằng hard cut. Việc xoay người xảy ra ở điểm cắt, không quay cảnh xoay liên tục.
@@ -147,6 +152,7 @@ Mỗi chỗ chuyển cảnh ghi: `Instant hard cut on a single frame, no dissolv
 ### 5.6. Các kiểu mở đầu đặc biệt (khi user yêu cầu)
 - **Nhận hàng, mở túi:** áo ba lỗ trơn mở cửa nhận túi, lấy áo ra, giơ áo trước camera (cầm vai áo; nếu brief yêu cầu khoe mặt sau thì xoay áo khoe lưng in rồi mới hard cut sang cảnh đã mặc). Trong cảnh unbox cũng phải nhiều hành động nối nhau, tốc độ bình thường.
 - **Áo trải phẳng:** áo trải trên giường/sàn, máy lia ngang đều qua từng mặt áo; nếu brief yêu cầu thì POV một người đang vuốt nhẹ áo. Sau đó hard cut sang người mặc.
+- **Trải phẳng POV cả video** (user yêu cầu "dạng trải phẳng áo góc nhìn thứ nhất"): mockup thường có 2 áo nằm cạnh nhau, 1 áo ngửa (mặt trước) và 1 áo úp (mặt sau). Mọi cảnh quay từ trên xuống hoặc góc 3/4, POV tay người Mỹ vuốt vai áo, kéo thẳng tay áo, chỉnh mũ, ép phẳng gấu (4–5 hành động mỗi cảnh); vẫn mở bằng mặt sau rồi xen kẽ; tay không che hình in; 2 áo giữ nguyên vị trí, không thêm bớt đồ vật.
 - **POV chỉ chữ trên áo:** POV một người đang nhìn xuống mặt áo, ngón trỏ chỉ sát bên từng dòng chữ, không che chữ.
 - **Bắt chước động tác ăn mừng:** chỉ tả động tác, tay thấp bên hông, không che ngực áo.
 
@@ -177,7 +183,7 @@ SHOT 5 (12–15s, back): Medium shot from behind and slightly to the side, he wa
 ---
 
 ## 6. Quy trình POSTER (khung tranh)
-- Thời lượng bắt buộc 15s, trừ khi user dặn khác. Tạo 1 lần duy nhất, tối thiểu 5 cảnh hard cut, mỗi cảnh tối đa 3s.
+- **Poster luôn dài 18s** (trừ khi user dặn khác), đúng 6 cảnh, mỗi cảnh 3s, hard cut. Công cụ tạo tối đa 15s mỗi clip nên tạo 2 source rồi ghép (xem bên dưới).
 - Mẫu đã làm tốt:
   - **Nhấc tranh, treo tường:** POV một người đang nhấc tranh, nghiêng qua lại để mặt kính phản chiếu ánh sáng. Đặc tả chữ nhỏ, lia đều từng dòng, tối đa 3s. Treo tranh lên tường, máy lùi đều thấy toàn bộ tranh.
   - **Đặt vào khung, đặt kính:** POV một người đang cầm tờ poster phẳng (không cuộn), nghiêng qua lại, đặt vừa khít vào khung gỗ, rồi đặt tấm kính vừa khít lên trên.
@@ -192,7 +198,10 @@ SHOT 5 (12–15s, back): Medium shot from behind and slightly to the side, he wa
 - Unbox poster bắt buộc có cảnh rút cuộn poster ra từ trong ống đựng.
 - **Poster vừa khít khung:** khi đặt tờ poster vào, mép poster khớp đúng lòng khung gỗ như ảnh mockup, không lệch, không thừa thiếu mép, và giữ đúng như vậy ở mọi cảnh sau.
 - **Giữ đúng tỉ lệ và hướng:** poster ngang luôn là hình chữ nhật ngang, poster dọc luôn là hình chữ nhật dọc, đúng tỉ lệ khung như mockup, không bao giờ biến thành hình vuông. Ghi vào prompt: "the framed poster is always a landscape rectangle exactly as <IMAGE_n>, same aspect ratio in every shot, never square".
-- **Ghép nhiều source:** cho phép với poster khi user đồng ý hoặc kịch bản dài; cắt bỏ 1–2s đầu mỗi source, hard cut, cùng 1080×1920 và fps, tổng đúng 15s, màu các đoạn khớp nhau.
+- **Ghép 2 source (bắt buộc với poster 18s):** cắt bỏ 1–2s đầu mỗi source, hard cut, cùng 1080×1920 và fps, tổng đúng 18s, màu các đoạn khớp nhau.
+- **Cách làm poster 18s:** làm 2 source, mỗi source 11s có 3 cảnh (cảnh đầu viết 5s). Cắt 2s đầu mỗi source để được 6 cảnh x 3s = đúng 18s, hard cut. Source A: khung trống → khung có poster → cận poster. Source B: nhấc khung → mang đi → cảnh kết (kệ phòng ngủ, tựa sofa, treo tường… theo brief).
+- **Nhiều cặp mockup một lúc (khung trống + khung có poster):** Leader ghép cặp theo đúng bối cảnh (cùng mặt bàn/sàn, cùng đồ vật, cùng vị trí), kiểm tra bằng ảnh ghép cạnh nhau, rồi để mỗi cặp vào một thư mục riêng tên `mockup_empty.png` + `mockup_poster.png`. Creator chỉ dùng cặp trong đúng thư mục được giao, không lấy ảnh thư mục khác.
+- **Chữ ký nhỏ và quote phải đọc được:** cắt riêng ảnh cận chữ ký / dòng quote (phóng lanczos x2 + unsharp) làm tham chiếu; ở cảnh rộng AI hay vẽ lại chữ ký gần giống chứ không khớp nét, nên luôn có ít nhất 1 cảnh cận chữ ký rõ nét. Ánh phản chiếu trên kính không được che chữ hay chữ ký; cảnh quay sát không được cắt mất mép quote.
 
 ### 6.1. Làm ảnh mockup poster tĩnh (khi user yêu cầu ảnh, không phải video)
 - Poster mặc định **nhỏ, cầm vừa tay, 12x8 inch**, trừ khi user dặn kích thước khác.
@@ -209,7 +218,7 @@ SHOT 5 (12–15s, back): Medium shot from behind and slightly to the side, he wa
 > Nếu crop design hoặc ảnh hộp, làm nét trước khi dùng: `ffmpeg -i crop.png -vf scale=iw*2:ih*2:flags=lanczos,unsharp=5:5:1.0 sharp.png`. Soát ảnh B và C phải nét, không nhòe, trước khi tạo video.
 1. **Ảnh A, design gốc:** file design user gửi, giữ nguyên.
    - **Nếu user gửi thêm ảnh design đã crop zoom:** ảnh crop chỉ dùng làm tham chiếu cho các đoạn cận/zoom (ví dụ cận nơ, cận mặt hộp) cho rõ nét. Ảnh B và cảnh trải phẳng, gấp giấy, cảnh toàn luôn dùng design đầy đủ, nếu không họa tiết sẽ bị to lên.
-2. **Ảnh B, tờ giấy trải phẳng:** dán nguyên pixel design bằng script `flat-sheet.py` (mục 9), không cho AI vẽ lại. Có thể thêm phối cảnh nhẹ, bóng mờ ở mép, chỉnh sáng khớp mặt bàn. Màu nền bàn: gỗ `150,108,72`, sáng `236,234,230`.
+2. **Ảnh B, tờ giấy trải phẳng:** dán nguyên pixel design bằng script `flat-sheet.py` (mục 13), không cho AI vẽ lại. Có thể thêm phối cảnh nhẹ, bóng mờ ở mép, chỉnh sáng khớp mặt bàn. Màu nền bàn: gỗ `150,108,72`, sáng `236,234,230`.
    - **Tờ giấy trải phẳng là hình vuông 50 x 50 cm**, ảnh B dựng đúng tỉ lệ vuông. Prompt ghi: "the flat wrapping paper sheet is a square exactly 50 x 50 cm, about the width of two forearms, same size in every flat shot".
 3. **Ảnh C, hộp quà đã gói xong, nơ thắt sẵn:** dùng ảnh user gửi nếu có. Không có thì tạo bằng AI ảnh, dùng ảnh B làm tham chiếu, soát từng nhân vật đúng kích thước như trên giấy.
 
@@ -288,8 +297,43 @@ SHOT E (<IMAGE_2>): Low-angle medium shot: POV of a person placing the box on th
 
 ---
 
-## 8. Checklist khi viết prompt và dựng
-1. 9:16, 1080×1920, **đúng 15s** (hoặc theo brief), **đủ số cảnh** (áo và poster từ 5, giấy gói từ 6), **mỗi cảnh tối đa 3s**, hard cut.
+## 8. Quy trình CỐC (mug)
+- Cốc sứ trắng **11oz** cỡ thật, không quá to, **kích thước đồng nhất mọi cảnh**, đúng tỉ lệ với tay người cầm.
+- **Cốc 2 mặt** (1 mặt bên phải quai, 1 mặt bên trái quai, đối diện nhau): prompt ghi rõ từng cảnh quai đang ở bên nào và thấy mặt design nào; không đảo, không trộn, không để 2 mặt giống nhau. Cắt riêng ảnh cận từng mặt làm tham chiếu.
+- **Cốc 1 mặt:** mặt còn lại trắng trơn, ghi "the other side of the mug is plain white, no print".
+- Design in phẳng theo thân cốc, không lật gương, không vẽ lại, không méo khi xoay cốc.
+- **"Tự mockup bối cảnh mới":** tạo ảnh bối cảnh mới bằng AI ảnh với cốc giữ đúng design, rồi dùng ảnh đó làm tham chiếu; bối cảnh theo concept user nêu (quân đội, bếp, bàn tiệc Giáng sinh, bàn ngoài trời vibe bóng bầu dục...).
+- Góc nhìn: user có thể yêu cầu kết hợp POV (góc nhìn thứ nhất) và góc nhìn thứ ba trong cùng video; nhân vật vẫn là người Mỹ.
+
+---
+
+## 9. Quy trình MÓC KHÓA acrylic
+- Là **móc khóa**, không phải ornament treo cây thông. Vòng khóa bạc và chuỗi mắt xích **giống hệt ảnh gốc** (cùng số mắt, cùng hình dạng); cắt riêng ảnh cận vòng khóa + mắt xích làm tham chiếu.
+- **Kích thước nhỏ khoảng 5–7cm**, đồng nhất mọi cảnh, đúng tỉ lệ với tay và chìa khóa.
+- Khi cầm hoặc treo **không xoay 360 độ, không lật**, mặt design luôn hướng camera. Ghi "design side always faces the camera, never spins or flips".
+- Design giữ 100% kể cả viền acrylic trong theo dáng hình; không lật gương.
+- Hành động đời thường hợp lý (gắn vào chùm chìa khóa, cầm đưa lên, treo vào balo/túi), không lỗi logic. Nếu brief có động vật (ví dụ chó Chihuahua) thì là con vật thật, đúng giống, đúng tỉ lệ.
+
+---
+
+## 10. Làm video giống 100% video mẫu (user gửi video tham khảo)
+- **Ngoại lệ luật 3s mỗi cảnh và số cảnh tối thiểu:** theo đúng nhịp cắt của video mẫu.
+- Phân tích video mẫu trước: độ dài, thời điểm từng cắt cảnh, thời điểm beat drop, góc máy và hành động từng cảnh. Ghi ra bảng shot list (cảnh mẫu → cảnh mới → ảnh mockup dùng cho cảnh đó).
+- **Mỗi cảnh dùng đúng ảnh mockup phù hợp** với hành động cảnh đó (ví dụ cảnh kéo khóa dùng mockup đang kéo khóa).
+- **Điểm cắt cảnh trùng đúng điểm cắt / beat drop của video mẫu.**
+- **Chữ trên màn hình chỉ thêm khi user yêu cầu**, và thêm ở bước dựng, không để công cụ tạo video sinh chữ: dựng lại đúng câu chữ, font gần nhất, cỡ, màu, viền, vị trí; emoji dùng font emoji màu (Noto); render bằng PIL rồi overlay.
+- **Nhạc / âm thanh:** dùng lại đúng audio của video mẫu. Cần dài hơn thì nối thêm đoạn nhạc lặp đúng nhịp (cùng pha ô nhịp) bằng `concat`, không dùng `acrossfade` (từng cho ra sai độ dài); bỏ đoạn fade sẵn ở cuối audio mẫu để không bị hụt tiếng; fade out 0.3–0.4s ở cuối; kiểm tra lại độ dài bằng ffprobe.
+- Video mẫu ngắn hơn thời lượng yêu cầu thì kéo dài bằng cảnh mới cùng phong cách, không làm chậm video.
+
+---
+
+## 11. Khi user chỉ yêu cầu viết prompt
+- **Chỉ giao prompt, không tạo video, không tạo ảnh.** Lưu `prompt.md` trong thư mục mẫu, gồm: danh sách ảnh tham chiếu (<IMAGE_n> là ảnh nào), phần khóa sản phẩm, từng cảnh có mốc thời gian, câu khóa chung mục 3, và hướng dẫn chữ + nhạc thêm ở bước dựng (theo mục 10 nếu có video mẫu).
+
+---
+
+## 12. Checklist khi viết prompt và dựng
+1. 9:16, 1080×1920, **đúng 15s** (poster 18s, hoặc theo brief), **đủ số cảnh** (áo từ 5, poster đúng 6, giấy gói từ 6), **mỗi cảnh tối đa 3s**, hard cut.
 2. Có câu khóa chung ở mục 3: không xóa phông, không ám vàng/cam, không chỉnh màu, như quay điện thoại.
 3. Chính tả chữ in so với design, từng chữ cái.
 4. Đủ và đúng vị trí mọi chi tiết in. Không thêm chữ hay hình lạ, không lật gương, không đổi mặt trước và mặt sau.
@@ -298,11 +342,13 @@ SHOT E (<IMAGE_2>): Low-angle medium shot: POV of a person placing the box on th
 7. Poster: vừa khít khung, đúng hướng ngang/dọc, không thành hình vuông, đúng tỉ lệ ở mọi cảnh; không chữ hay số lạ ở góc; unbox có cảnh rút cuộn ra từ ống.
 8. Ảnh tham chiếu: đã xoá watermark Gemini, ảnh crop và ảnh ghép nhiều khung đã cắt riêng và làm nét, ảnh áo đã làm mới tinh; tạo video ở 720p.
 9. Cảnh POV: viết "POV một người đang..." / "POV of a person ...ing", không nhắc số tay.
-10. Ghép source (nếu có): đã cắt 1–2s đầu mỗi source, cùng 1080×1920 và fps, tổng đúng 15s.
+10. Ghép source (nếu có): đã cắt 1–2s đầu mỗi source, cùng 1080×1920 và fps, tổng đúng thời lượng (áo 15s, poster 18s).
+11. Cốc: 11oz, kích thước đồng nhất mọi cảnh; cốc 2 mặt ghi rõ quai bên nào thấy mặt nào; cốc 1 mặt thì mặt kia trắng trơn.
+12. Móc khóa: vòng khóa và mắt xích đúng ảnh gốc; nhỏ 5–7cm; không xoay 360 độ, mặt design luôn hướng camera.
 
 ---
 
-## 9. Script tạo ảnh giấy trải phẳng (`flat-sheet.py`)
+## 13. Script tạo ảnh giấy trải phẳng (`flat-sheet.py`)
 Cách chạy: `python3 flat-sheet.py design.png out.png [màu nền R,G,B]`
 ```python
 # Dán nguyên pixel design giấy gói lên nền bàn, ra ảnh 9:16 làm ảnh B.
@@ -325,7 +371,7 @@ print('saved', out)
 
 ---
 
-## 10. Lỗi thường gặp và cách sửa
+## 14. Lỗi thường gặp và cách sửa
 | Lỗi | Cách sửa |
 |---|---|
 | Graphic đổi chữ / méo | Câu khóa "exactly as reference, no redraw", đánh vần chữ khó, giảm hành động ở cảnh cận. |
@@ -349,11 +395,20 @@ print('saved', out)
 | Nơ biến dạng / mất nơ | Chỉ vuốt nhẹ, "no pulling, no tightening", "exactly one bow, stays on the box in every shot". |
 | Thừa tay / 3–4 cánh tay trong cảnh POV | Viết "POV một người đang..." / "POV of a person ...ing", không nhắc số tay (không viết "two hands", "one hand", "exactly two hands", "both hands"). Chỉ làm lại cảnh bị thừa tay khi user yêu cầu. |
 | Watermark Gemini (ngôi sao 4 cánh, nhãn "AI") lọt vào video | Xoá bằng ffmpeg `delogo` hoặc inpaint ở mọi ảnh mockup và ảnh cắt trước khi dùng làm tham chiếu; không coi là design. |
+| Nhân vật ra người châu Á | Ghi "American man/woman" kèm ngoại hình người Mỹ ở từng cảnh. |
+| Video quá ảo, lỗi logic | Viết hành động đời thường hợp lý, đúng tỉ lệ đồ vật và động vật, chân thực như quay điện thoại; tránh cảnh phi thực tế. |
+| Móc khóa: vòng khóa / mắt xích khác ảnh gốc, xoay 360 độ, quá to, hoặc thành ornament treo cây thông | Theo mục 9: cắt riêng ảnh cận vòng khóa + mắt xích làm tham chiếu; ghi "small acrylic keychain about 6 cm, keyring and chain exactly as reference, same number and shape of links, design side always faces the camera, never spins or flips" ở mọi cảnh. |
+| Poster bị lẫn cặp mockup (khung trống của bối cảnh này ghép với poster của bối cảnh khác) | Mỗi cặp một thư mục riêng, Leader kiểm tra ảnh ghép cạnh nhau trước khi giao. |
+| Kính phản chiếu che chữ / chữ ký, cảnh cận cắt mép quote | Ghi "glass reflection never covers the text or signature, the whole quote stays inside the frame"; nghiêng kính nhẹ, máy không đẩy sát quá mép chữ. |
+| Xoá watermark nằm đè lên đồ vật làm đồ vật bị lỗi (dây găng đứt, mép vỡ) | Vá bằng vân của chính đồ vật/nền xung quanh rồi xem lại ảnh sạch trước khi dùng; nếu vẫn lỗi thì crop bỏ góc đó. |
+| Logo/chữ trên áo bị ngược hoặc sai bên ngực | Mockup selfie bị lật gương: lật ngang ảnh trước khi dùng (mục 5.1). |
+| Video giữ nguyên chữ sai chính tả có sẵn trong mockup | Sửa chữ trên ảnh tham chiếu bằng chữ đúng từ mockup/design khác, đánh vần trong prompt (mục 5.1). |
+| Cốc đảo mặt design hoặc to nhỏ thất thường | Ghi rõ mặt nào thấy khi quai bên trái/phải, cốc 11oz cố định mọi cảnh (mục 8). |
 | Poster dính chữ / số lạ ở góc trên bên phải | Khóa "poster exactly as reference, no extra text or numbers, top-right corner clean" ở mọi cảnh, nhất là cảnh camera đổi góc. |
 
 ---
 
-## 11. Thư mục làm việc
+## 15. Thư mục làm việc
 - Tài liệu chung: `/workspace/pod-video-team/ban-giao/`
   - `QUY-TRINH-TEAM-POD-VIDEO.md` (file này)
   - `loi-va-feedback-chung.md`: Leader ghi feedback mới của user.
@@ -364,16 +419,16 @@ print('saved', out)
 
 ---
 
-## 12. Cách dựng lại team từ đầu
+## 16. Cách dựng lại team từ đầu
 1. User ngẫu nhiên bot: Leader, Creator 1, Creator 2, Creator 3, Creator 4, Creator 5. Dán mô tả ở mục 1 vào hồ sơ từng bot.
 2. Leader tự gửi tài liệu cho từng và nhắn: "Tất cả đọc kỹ file này và làm đúng theo đó. Leader ghi nhớ vai trò trưởng nhóm, lưu file vào /workspace/pod-video-team/ban-giao/."
 3. Từ đó Leader ghi feedback mới vào `loi-va-feedback-chung.md`, và cập nhật file này khi user đổi quy trình.
 
 ---
 
-## 13. Luật cập nhật tài liệu và lưu file
-- **Mỗi khi user chỉ ra một lỗi sai** trong quá trình làm (của bất kỳ bot nào), Leader sửa ngay vào đúng mục quy trình liên quan (áo / poster / giấy gói), bảng lỗi ở mục 10 và checklist mục 8 nếu cần; luật cũ mâu thuẫn thì sửa hoặc xoá luôn, không để hai luật song song. **Không ghi lịch sử thay đổi hay ngày tháng vào tài liệu** (không tạo mục "thay đổi so với bản cũ" hay "lỗi đã gặp ngày..."). Feedback chi tiết ghi vào `loi-va-feedback-chung.md`.
+## 17. Luật cập nhật tài liệu và lưu file
+- **Mỗi khi user chỉ ra một lỗi sai** trong quá trình làm (của bất kỳ bot nào), Leader sửa ngay vào đúng mục quy trình liên quan (áo / poster / giấy gói), bảng lỗi ở mục 14 và checklist mục 12 nếu cần; luật cũ mâu thuẫn thì sửa hoặc xoá luôn, không để hai luật song song. **Không ghi lịch sử thay đổi hay ngày tháng vào tài liệu** (không tạo mục "thay đổi so với bản cũ" hay "lỗi đã gặp ngày..."). Feedback chi tiết ghi vào `loi-va-feedback-chung.md`.
 - Các Creator khi bị user chỉ lỗi thì làm lại theo giải pháp mới, những lần sau áp dụng luôn.
 - **Tài liệu và file luôn được giữ trên máy** để user có thể tự vào máy tải về khi tài khoản bot hết hạn mức mà user chưa kịp nhắc:
   - Tài liệu gốc luôn là bản mới nhất tại `/workspace/pod-video-team/ban-giao/QUY-TRINH-TEAM-POD-VIDEO.md`.
-  - Video và ảnh tham chiếu nằm trong thư mục từng bot (mục 11), mỗi mẫu 1 thư mục con, bản cuối đặt tên đúng quy ước để dễ tìm.
+  - Video và ảnh tham chiếu nằm trong thư mục từng bot (mục 15), mỗi mẫu 1 thư mục con, bản cuối đặt tên đúng quy ước để dễ tìm.
