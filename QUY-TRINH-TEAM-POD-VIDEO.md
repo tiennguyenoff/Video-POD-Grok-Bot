@@ -192,6 +192,11 @@ SHOT 5 (12–15s, back): Medium shot from behind and slightly to the side, he wa
   - **Unbox:** nhận hàng từ shipper, mở ống poster, rút cuộn poster ra từ trong ống đựng, mở cuộn giấy ra (chỉ ở cảnh này poster được cuộn), đặt phẳng vào khung gỗ, đặt khung lên kệ.
   - **Unbox, kết treo tường:** bưu tá trao ống cuộn → mở ống trải poster → lồng khung → treo tường → cảnh cuối camera di chuyển đổi vài góc nhìn poster.
   - **Treo tường:** user gửi ảnh tường trống + ảnh tranh đã treo; POV nhấc khung nghiêng cho kính bắt sáng, treo đúng vị trí, máy lùi thấy trọn tranh và đồ decor.
+- **Có mockup sẵn (ảnh khung trống + ảnh khung có poster): cảnh đầu luôn là POV một người đang lồng poster phẳng vào khung trống rồi đặt tấm kính vừa khít lên trên.** Dùng cả 2 ảnh làm tham chiếu, ảnh khung có poster là ảnh cuối cùng. Các cảnh sau (nhấc khung, cảnh kết) tính từ đó. Prompt mẫu cảnh lồng khung:
+```
+POV một người cầm nguyên tờ poster phẳng (không cuộn) trong ảnh tham chiếu cuối cùng tới nghiêng qua nghiêng lại, sau đó đặt vừa khớp vào khung gỗ, sau đó lấy tấm kính đặt vừa khít lên tiếp vào khung gỗ.
+```
+- **Không có mockup khung trống:** cảnh đầu tự sáng tạo theo concept trong `CONCEPT.md`, miễn là kích thước poster đồng nhất và không bị biến thành hình vuông.
 - Đầu vào hay gặp: ảnh khung trống trên bàn/tường + ảnh cùng bối cảnh đã có poster trong khung. Dùng cả 2 làm tham chiếu, đồ vật trên bàn giữ đúng vị trí.
 - Luật riêng: kích thước tranh không đổi suốt video; khóa đúng chữ và hình, chép nguyên văn chữ; giữ nguyên đồ vật trên bàn như ảnh user gửi; không ghi tên người thật (tả "exactly as <IMAGE_n>").
 - **Không để dính chữ, số lạ ở góc trên bên phải** (nhất là các cảnh cuối, cảnh camera đổi góc): khóa prompt ở mọi cảnh "poster exactly as reference, no extra text or numbers, top-right corner clean".
@@ -199,7 +204,7 @@ SHOT 5 (12–15s, back): Medium shot from behind and slightly to the side, he wa
 - **Poster vừa khít khung:** khi đặt tờ poster vào, mép poster khớp đúng lòng khung gỗ như ảnh mockup, không lệch, không thừa thiếu mép, và giữ đúng như vậy ở mọi cảnh sau.
 - **Giữ đúng tỉ lệ và hướng:** poster ngang luôn là hình chữ nhật ngang, poster dọc luôn là hình chữ nhật dọc, đúng tỉ lệ khung như mockup, không bao giờ biến thành hình vuông. Ghi vào prompt: "the framed poster is always a landscape rectangle exactly as <IMAGE_n>, same aspect ratio in every shot, never square".
 - **Ghép 2 source (bắt buộc với poster 18s):** cắt bỏ 1–2s đầu mỗi source, hard cut, cùng 1080×1920 và fps, tổng đúng 18s, màu các đoạn khớp nhau.
-- **Cách làm poster 18s:** làm 2 source, mỗi source 11s có 3 cảnh (cảnh đầu viết 5s). Cắt 2s đầu mỗi source để được 6 cảnh x 3s = đúng 18s, hard cut. Source A: khung trống → khung có poster → cận poster. Source B: nhấc khung → mang đi → cảnh kết (kệ phòng ngủ, tựa sofa, treo tường… theo brief).
+- **Cách làm poster 18s:** làm 2 source, mỗi source 11s có 3 cảnh (cảnh đầu viết 5s). Cắt 2s đầu mỗi source để được 6 cảnh x 3s = đúng 18s, hard cut. Source A: lồng poster vào khung (có đặt kính) → khung có poster → cận poster. Source B: nhấc khung → mang đi → cảnh kết (kệ phòng ngủ, tựa sofa, treo tường… theo brief).
 - **Nhiều cặp mockup một lúc (khung trống + khung có poster):** Leader ghép cặp theo đúng bối cảnh (cùng mặt bàn/sàn, cùng đồ vật, cùng vị trí), kiểm tra bằng ảnh ghép cạnh nhau, rồi để mỗi cặp vào một thư mục riêng tên `mockup_empty.png` + `mockup_poster.png`. Creator chỉ dùng cặp trong đúng thư mục được giao, không lấy ảnh thư mục khác.
 - **Chữ ký nhỏ và quote phải đọc được:** cắt riêng ảnh cận chữ ký / dòng quote (phóng lanczos x2 + unsharp) làm tham chiếu; ở cảnh rộng AI hay vẽ lại chữ ký gần giống chứ không khớp nét, nên luôn có ít nhất 1 cảnh cận chữ ký rõ nét. Ánh phản chiếu trên kính không được che chữ hay chữ ký; cảnh quay sát không được cắt mất mép quote.
 

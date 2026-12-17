@@ -24,13 +24,15 @@ File này chỉ ghi các concept mới user yêu cầu trong brief qua quá trì
 - Mô tả rõ trong prompt: mũ ngoài rời, lớp trong balaclava liền thân cùng màu, khóa bạc chạy liền từ gấu lên tận lớp mũ trong, kéo tới đâu che tới đó, chỉ hở mắt khi kéo kín; gửi ảnh cận mũ và khóa làm tham chiếu.
 
 ## 2. Poster:
+### Cảnh đầu khi không có mockup khung trống
+- Tự sáng tạo cảnh đầu thế nào cũng được, miễn kích thước poster đồng nhất và không bị biến thành hình vuông.
+
 ### Cảnh kết theo mockup user gửi kèm
 - **Mockup trên bãi cỏ**: cảnh kết **đặt poster tựa lên cửa sổ có nắng** (Poster Seahawks 88).
 - **Mockup trên bàn gỗ**: cảnh kết **treo poster lên tường** (Poster Seahawks 88, Poster Believe).
 - **Mockup trên thùng xe**: cảnh kết **đặt poster kế bên cửa sổ** (Poster Believe).
 
 ### Cảnh kết kệ phòng ngủ / tựa sofa
-- Mở đầu bằng khung trống rồi tới khung có poster.
 - Cảnh kết **đặt lên kệ trong phòng ngủ** hoặc **đặt tựa lên sofa** (Poster Ohio State Heisman, Poster Rocky).
 
 ## 3. Móc khóa:
