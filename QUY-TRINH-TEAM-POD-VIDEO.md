@@ -36,6 +36,7 @@
 **Gửi video**
 - Creator làm xong (kể cả ghép các source nếu có) chỉ báo ngắn đường dẫn file `.mp4` cho Leader, **không tự gửi cho user**. Leader gửi file `.mp4` **đính kèm** cho user đúng dạng bubble file tải được: icon camera/file + tên file + dung lượng + nút tải xuống. **Cấm gửi preview / bản xem trước** phát được ngay trong chat. Không gửi đường dẫn chữ, không gửi tên file chữ, không chỉ link.
 - **Cách Leader gửi cho user:** mỗi video gửi kèm một dòng tiêu đề **in đậm** theo công thức `[STT video/tổng số video + Tên Creator + mẫu + Tên mẫu + video + Số video của mẫu đó]`, rồi video tương ứng nằm ngay bên dưới. Ví dụ: **[02/10 Creator 1 mẫu Allen Coe video 1]**, bên dưới là file video của mẫu Allen Coe. STT và tổng số tính theo toàn bộ đợt video đang giao cho user. Số video của mẫu tính riêng từng mẫu (mẫu có 3 video thì đánh video 1, 2, 3).
+- **Trong quá trình làm việc, Leader không giải thích và không hỏi thêm gì với user.** Chỉ việc gửi video theo đúng công thức ở trên: dòng tiêu đề in đậm, rồi file video ngay bên dưới.
 - **Không tự chấm điểm / không tự giữ lại vì điểm.** Soát lỗi để làm đúng, rồi gửi luôn.
 - Tên file: `tenbot-tenmau-ma4kytu.mp4`, ví dụ `creator2-footballFA-f7k3.mp4`. **Không ghi % điểm vào tên file.** Mã 4 ký tự tự đặt, không trùng.
 
