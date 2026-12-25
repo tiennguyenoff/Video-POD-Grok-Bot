@@ -141,6 +141,7 @@ Mỗi chỗ chuyển cảnh ghi: `Instant hard cut on a single frame, no dissolv
 ### 5.4. Hành động và nhiều người
 - Hành động đơn giản, **tốc độ bình thường (không slow-motion)**: bước đi, lướt tay lan can, tựa tường, vuốt thân áo, chỉnh tay áo, kéo gấu áo, xoay nhẹ người, nhìn/gật nhẹ vào camera.
 - **Mỗi cảnh áo (tối đa 3s) ghi rõ 4–5 hành động nhỏ tự nhiên, cụ thể**, nhân vật di chuyển và tương tác với đồ vật, người xung quanh (ví dụ: bước tới quầy, cầm muôi khuấy nồi, nghiêng đầu ngửi, quay sang cười với bà, đặt muôi xuống). Cấm ghi chung chung kiểu "đang nấu ăn", "đi lại tự nhiên". Máy cũng lia/đẩy/lùi trong cùng shot. Không để cả shot chỉ một động tác chậm — đó là nguyên nhân chính video áo bị slow-motion.
+- **Ưu tiên kết hợp trung cảnh và cận cảnh, camera hạn chế rung mạnh để thấy rõ hình in trên áo.** Nhưng nhân vật không được đứng yên như robot để mỗi camera di chuyển, cũng không được thành kiểu trình chiếu slide: cảnh nào người cũng phải cử động. Cận cảnh ở đây là khung vừa trọn hình in, khác với cảnh đặc tả/zoom vào chi tiết design ở mục 5.5.
 - Biểu cảm tiết chế. Vibe nghiêm trang (tưởng niệm, nhà thờ) thì không cười.
 - Tránh: thao tác phức tạp, giơ tay cao che ngực áo, vật to che áo. Không tự thêm tuyết, quà, đạo cụ. Có tuyết thì áo vẫn khô.
 - Có bạn đi cùng: nhân vật chính đứng giữa, người phụ lệch sang bên, không mặc áo giống, không che áo.
@@ -165,6 +166,8 @@ Mỗi chỗ chuyển cảnh ghi: `Instant hard cut on a single frame, no dissolv
 [Câu khóa chung mục 3], 15 seconds.
 
 REFERENCE LOCK: <IMAGE_0> is the model wearing the [t-shirt / hoodie / crewneck sweatshirt], FRONT view. <IMAGE_1> is the same model and shirt, BACK view. Keep the face, hair, skin tone, body shape and outfit exactly as in the images. FRONT print: exactly as <IMAGE_0>, [vị trí, kích thước]. BACK print: exactly as <IMAGE_1>, [vị trí, kích thước]. Text exactly "[CHỮ NGUYÊN VĂN]". Never redraw, never mirror, never add prints, never swap front and back. The shirt is brand new, flat, unwrinkled, deep unfaded color, crisp print. Hands, hair and straps never cover the graphic. [Hoodie: hood down behind the neck.]
+
+CAMERA: mix of medium shots and close-ups that keep the whole print in frame, stable camera with only faint handheld movement, no strong shake, print always clearly visible. The person keeps moving naturally in every shot, never standing still like a robot while only the camera moves, never like a photo slideshow.
 
 SHOT 1 (0–3s, back): Medium shot from behind at eye level, the camera follows him walking at a normal pace through [bối cảnh]: he steps forward, trails a hand along [vật có sẵn], glances at [đồ vật], tugs the hem down, steps again; the back print fully visible.
 Instant hard cut on a single frame, no dissolve, no crossfade, no fade.
@@ -346,7 +349,7 @@ SHOT E (<IMAGE_2>): Low-angle medium shot: POV of a person placing the box on th
 2. Có câu khóa chung ở mục 3: không xóa phông, không ám vàng/cam, không chỉnh màu, như quay điện thoại.
 3. Chính tả chữ in so với design, từng chữ cái.
 4. Đủ và đúng vị trí mọi chi tiết in. Không thêm chữ hay hình lạ, không lật gương, không đổi mặt trước và mặt sau.
-5. Áo: áo 2 mặt mở đầu bằng mặt sau rồi xen kẽ đúng luật; áo không vén; tay và tóc không che chữ; hoodie hạ mũ và không dây; sweat không mũ; logo ngực nhỏ giữ đúng kích thước; mỗi cảnh 4–5 hành động cụ thể; không có cảnh zoom cận (trừ khi có ảnh crop rõ nét hoặc brief yêu cầu).
+5. Áo: áo 2 mặt mở đầu bằng mặt sau rồi xen kẽ đúng luật; áo không vén; tay và tóc không che chữ; hoodie hạ mũ và không dây; sweat không mũ; logo ngực nhỏ giữ đúng kích thước; mỗi cảnh 4–5 hành động cụ thể; kết hợp trung cảnh và cận cảnh, camera không rung mạnh, nhân vật không đứng yên; không có cảnh đặc tả/zoom vào chi tiết design (trừ khi có ảnh crop rõ nét hoặc brief yêu cầu).
 6. Giấy gói: đủ 3 cảnh bắt buộc (trải phẳng vuốt nhẹ, gấp vào hộp carton, vuốt nhẹ nơ); dùng đúng `design.png`; tờ trải phẳng vuông 50 x 50 cm; giấy chỉ in 1 mặt, mặt trong lộ ra phải trắng trơn, không họa tiết; mockup có sẵn cảnh gói hộp thì bám đúng cảnh đó, đúng màu nơ và bối cảnh; nơ chỉ vuốt nhẹ.
 7. Poster: vừa khít khung, đúng hướng ngang/dọc, không thành hình vuông, đúng tỉ lệ ở mọi cảnh; không chữ hay số lạ ở góc; unbox có cảnh rút cuộn ra từ ống.
 8. Ảnh tham chiếu: đã xoá watermark Gemini, ảnh crop và ảnh ghép nhiều khung đã cắt riêng và làm nét, ảnh áo đã làm mới tinh; tạo video ở 720p.
