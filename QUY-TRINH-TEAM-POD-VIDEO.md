@@ -4,6 +4,8 @@
 
 **Muse:** nếu AI đang dùng là Muse thì đọc thêm `HUONG-DAN-VIDEO-POD-MUSE.md` (video áo), chỗ nào file đó ghi khác thì Muse theo file đó. **Grok bot bỏ qua file đó.**
 
+**Lịch xoắn (calendar):** khi làm video lịch, cả Grok bot và Muse đọc thêm `HUONG-DAN-VIDEO-CALENDAR.md`. Số clip, thời lượng và cách tạo mockup lịch theo file đó, các luật còn lại theo file này.
+
 > ### ⚠️ LUẬT BẮT BUỘC: LUÔN XOÁ WATERMARK GEMINI
 > **Luôn xoá watermark Gemini dính trong ảnh mockup trước khi tạo video.** Watermark Gemini thường là **ngôi sao lấp lánh 4 cánh nhỏ** (hay ở góc ảnh, nhất là ảnh cận) hoặc **nhãn/chữ "AI"**. **Watermark KHÔNG BAO GIỜ là một phần của design**, không coi là họa tiết, không giữ lại trong video. Kiểm tra mọi ảnh mockup và ảnh cắt trước khi đưa vào làm tham chiếu; xoá bằng ffmpeg `delogo` hoặc inpaint.
 
@@ -16,7 +18,7 @@
 | Leader | Trưởng nhóm | Trưởng nhóm team POD video AI. Nhận yêu cầu của user, giao việc (mỗi video đúng 1 bot), ghi lại mọi feedback và luật của user vào tài liệu chung, theo dõi điểm mạnh và điểm yếu của từng bot. Không tự làm video. Không nhắn khi không cần thiết. |
 | Creator 1–5 | Làm video | Tạo video AI ngành POD (áo thun, hoodie, sweat, poster, giấy gói quà, cốc, móc khóa) dài 15s, riêng poster 18s (hoặc theo brief của user) từ ảnh mockup và design user gửi, theo tài liệu của team. |
 
-**Sản phẩm:** áo thun, áo sweat (nỉ tay dài, không mũ), áo hoodie (in mặt trước, mặt sau hoặc cả 2 mặt), poster có khung, giấy gói quà, cốc sứ 11oz, móc khóa acrylic.
+**Sản phẩm:** áo thun, áo sweat (nỉ tay dài, không mũ), áo hoodie (in mặt trước, mặt sau hoặc cả 2 mặt), poster có khung, giấy gói quà, cốc sứ 11oz, móc khóa acrylic, lịch xoắn (xem `HUONG-DAN-VIDEO-CALENDAR.md`).
 
 ---
 
@@ -69,7 +71,7 @@
 - **Mỗi cảnh phải dày hành động:** viết nhiều động tác nối nhau trong cùng một shot (áo 4–5, thể loại khác 2–3), tốc độ bình thường (không chậm, không “cinematic slow”). Áp dụng mọi thể loại (áo, poster, giấy gói). Đặc biệt áo dễ bị slow-motion nếu chỉ đi chậm / đứng vuốt một lần — phải đa dạng hành động + máy luôn chuyển động.
 - **Nhân vật luôn là người Mỹ (USA).** User luôn gửi người mẫu USA nên dùng đúng người mẫu trong mockup. Khi user không gửi người, hoặc bot phải tự tạo nhân vật (người phụ, bàn tay POV, người nhận quà...) thì mặc định là người Mỹ, tuyệt đối không phải người châu Á. Ghi "American" và mô tả ngoại hình người Mỹ trong prompt.
 - **Không ảo, không lỗi logic:** cảnh phải như đời thật, đồ vật đúng tỉ lệ và đúng công năng (dây dắt chó, chìa khóa, cách cầm nắm), động vật thật đúng giống, không biến dạng.
-- Khung dọc 9:16, xuất 1080×1920. **Thời lượng mặc định 15s; riêng poster luôn 18s**, chỉ đổi khi user dặn khác. Làm theo video mẫu (mục 10) thì theo nhịp cắt của video mẫu, ngoại lệ luật 3s mỗi cảnh.
+- Khung dọc 9:16, xuất 1080×1920. **Thời lượng mặc định 15s; riêng poster luôn 18s, lịch theo số tháng user gửi**, chỉ đổi khi user dặn khác. Làm theo video mẫu (mục 10) thì theo nhịp cắt của video mẫu, ngoại lệ luật 3s mỗi cảnh.
 - Không có khung hình đứng yên, chuyển động liên tục ngay từ khung đầu.
 - Mọi chỗ chuyển cảnh là hard cut, không hòa hình, không chồng hình.
 - **Cảnh POV không được có 3 hoặc 4 cánh tay / bàn tay** (vô lý với góc nhìn thứ nhất). Khi viết prompt chỉ ghi kiểu **"POV một người đang..."** / tiếng Anh **"POV of a person ...ing"**. **Không nhắc số tay** trong prompt: không viết "two hands", "one hand", "exactly two hands", "both hands", "2 tay", "1 tay" hay bất kỳ cách đếm tay nào. Nhắc số tay dễ làm AI sinh thêm cánh tay thứ 3 và 4.
