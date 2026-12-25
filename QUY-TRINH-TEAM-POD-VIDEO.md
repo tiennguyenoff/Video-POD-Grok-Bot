@@ -2,6 +2,8 @@
 
 **Đây là tài liệu chính.** Khi có mâu thuẫn với tài liệu khác thì theo bản này. Yêu cầu mới của user trong chat luôn ưu tiên hơn tài liệu. Concept cảnh mở đầu / cảnh kết riêng theo brief nằm trong `CONCEPT.md`.
 
+**Muse:** nếu AI đang dùng là Muse thì đọc thêm `HUONG-DAN-VIDEO-POD-MUSE.md` (video áo), chỗ nào file đó ghi khác thì Muse theo file đó. **Grok bot bỏ qua file đó.**
+
 > ### ⚠️ LUẬT BẮT BUỘC: LUÔN XOÁ WATERMARK GEMINI
 > **Luôn xoá watermark Gemini dính trong ảnh mockup trước khi tạo video.** Watermark Gemini thường là **ngôi sao lấp lánh 4 cánh nhỏ** (hay ở góc ảnh, nhất là ảnh cận) hoặc **nhãn/chữ "AI"**. **Watermark KHÔNG BAO GIỜ là một phần của design**, không coi là họa tiết, không giữ lại trong video. Kiểm tra mọi ảnh mockup và ảnh cắt trước khi đưa vào làm tham chiếu; xoá bằng ffmpeg `delogo` hoặc inpaint.
 
