@@ -1,14 +1,16 @@
 # HƯỚNG DẪN VIDEO LỊCH XOẮN (CALENDAR)
 
-> Đọc `QUY-TRINH-TEAM-POD-VIDEO.md` trước, rồi đọc file này khi làm sản phẩm lịch. Luật chung (câu khóa, mỗi cảnh tối đa 3s, POV, người Mỹ, watermark, cách gửi video) theo file chính. File này chỉ ghi phần riêng của lịch.
+> **CHỈ đọc file này và thư mục `MEDIA-CALENDAR/` khi làm sản phẩm LỊCH. Làm áo, poster, giấy gói, cốc, móc khóa thì bỏ qua.**
 >
-> **User gửi ảnh design gốc và 1 ảnh lịch mẫu** (cuốn lịch khác, để lấy đúng hình dạng). Bot tự làm bộ mockup, tạo video, ghép và giao video thành phẩm.
+> Đọc `QUY-TRINH-TEAM-POD-VIDEO.md` trước, rồi đọc file này. Luật chung (câu khóa, mỗi cảnh tối đa 3s, POV, người Mỹ, watermark, cách gửi video) theo file chính. File này chỉ ghi phần riêng của lịch.
+>
+> **User chỉ cần gửi ảnh design gốc.** Ảnh lịch mẫu trắng trơn có sẵn trong `MEDIA-CALENDAR/`; user gửi ảnh lịch mẫu riêng thì dùng ảnh của user. Bot tự làm bộ mockup, tạo video, ghép và giao video thành phẩm.
 
 ---
 
 ## 1. Quy trình
 
-1. Nhận design và ảnh lịch mẫu, đặt tên và soát (mục 2).
+1. Nhận design, lấy ảnh lịch mẫu trong `MEDIA-CALENDAR/`, đặt tên và soát (mục 2).
 2. Tạo bộ mockup bằng AI ảnh theo đúng thứ tự: bìa trước → bìa sau → tháng đầu tiên → các tháng còn lại (mục 3).
 3. Đối chiếu từng mockup với design, xóa watermark (mục 4).
 4. Tạo từng clip video từ mockup (mục 5, 6).
@@ -18,7 +20,17 @@
 
 ## 2. Nhận và soát design
 
-- Ảnh lịch mẫu đặt tên `mau.png`. **Chỉ lấy hình dạng cuốn lịch** (gáy xoắn, độ dày, tỉ lệ, cách nằm trên bàn), không lấy hình in hay chữ trên đó.
+**Ảnh có sẵn trong `MEDIA-CALENDAR/`:**
+
+| File | Dùng để |
+|---|---|
+| `lich-dong.jpg` | Lịch đóng, trắng trơn. Ảnh khung cho bìa trước |
+| `lich-mo.jpg` | Lịch mở, trắng trơn. Ảnh khung cho tháng đầu tiên |
+| `vi-du-bia-sau.jpg` | Ví dụ để xem bố cục, decor, ánh sáng. Lỗi cần tránh: chữ nhỏ trên tấm bảng bên trái bị biến dạng |
+| `vi-du-thang-4-sai-ngay.jpg` | Ví dụ để xem bố cục, decor, ánh sáng. Lỗi cần tránh: hàng ngày 18–22 bị lặp 2 lần |
+
+- **2 ảnh `vi-du-...` chỉ để xem, không đưa vào làm ảnh tham chiếu**, nếu không AI chép luôn hình in, chữ và lỗi.
+- Ảnh lịch mẫu chỉ lấy hình dạng cuốn lịch (gáy xoắn, độ dày, tỉ lệ, cách nằm). Mặt bàn và decor chọn theo chủ đề design.
 - Design đặt tên: `cover.png`, `back.png`, `m01.png` ... `m12.png`.
 - Nhiều trang gộp trong 1 ảnh thì cắt riêng từng trang bằng đúng pixel gốc, không tạo lại.
 - Soát tên tháng, năm, thứ của ngày 1 và số ngày trong tháng. In lịch đúng để đối chiếu (tuần bắt đầu Chủ nhật): `python3 -c "import calendar; print(calendar.TextCalendar(6).formatyear(2027))"`, thay 2027 bằng năm trên design.
@@ -31,23 +43,23 @@
 
 ## 3. Tạo bộ mockup
 
-Mỗi mockup dùng **đúng 2 ảnh tham chiếu**: 1 ảnh khung (hình dạng lịch + bối cảnh) và 1 ảnh design. Làm lần lượt, vì ảnh sau dùng ảnh trước làm khung.
+Mỗi mockup dùng 1 ảnh khung (hình dạng lịch + bối cảnh) và 1 ảnh design, riêng tháng đầu tiên thêm `lich-mo.jpg`. Làm lần lượt, vì ảnh sau dùng ảnh trước làm khung.
 
 | Bước | Ảnh khung | Ảnh design | Kết quả |
 |---|---|---|---|
-| 1. Bìa trước | `mau.png` | `cover.png` | `mock-cover.png`, chốt luôn bàn và đạo cụ cho cả bộ |
+| 1. Bìa trước | `lich-dong.jpg` | `cover.png` | `mock-cover.png`, chốt luôn bàn và đạo cụ cho cả bộ |
 | 2. Bìa sau | `mock-cover.png` | `back.png` | `mock-back.png` |
-| 3. Tháng đầu tiên | `mock-cover.png` | `m01.png` | `mock-01.png`, chốt góc máy và vị trí lịch mở |
+| 3. Tháng đầu tiên | `mock-cover.png` (bối cảnh) + `lich-mo.jpg` (hình dạng) | `m01.png` | `mock-01.png`, chốt góc máy và vị trí lịch mở |
 | 4. Các tháng còn lại | **`mock-01.png`** | `m02.png`, `m03.png`... | `mock-02.png`, `mock-03.png`... |
 
 - Bước 4 luôn lấy `mock-01.png` làm khung, **không lấy lại `mock-cover.png`**, nếu không góc lịch mỗi tháng một khác. Không lấy tháng 2 làm khung cho tháng 3, lỗi sẽ cộng dồn.
 - Tự chọn mặt bàn và 2–3 món decor hợp chủ đề design (diễn viên, ca sĩ, bóng bầu dục...). Decor không đè lên lịch.
-- Ảnh design đã là ảnh chụp cuốn lịch thật (thấy vòng xoắn) thì không cần `mau.png`: dùng thẳng ảnh đó, bảo AI đặt lên bàn.
+- Ảnh design đã là ảnh chụp cuốn lịch thật (thấy vòng xoắn) thì không cần ảnh lịch mẫu: dùng thẳng ảnh đó, bảo AI đặt lên bàn.
 - Ảnh ra 9:16 hoặc vuông, thấy trọn cuốn lịch.
 
-### 3.1. Bìa trước (`mau.png` + `cover.png`)
+### 3.1. Bìa trước (`lich-dong.jpg` + `cover.png`)
 ```
-Cận cảnh gần, đổi ảnh trên tấm lịch ở ảnh thứ nhất thành ảnh thứ hai, giống 100% với ảnh gốc và không bị thay đổi. Giữ đúng hình dạng cuốn lịch, gáy xoắn và độ dày của ảnh thứ nhất, bỏ hết hình in và chữ cũ. Tấm lịch được đặt trên [mặt bàn + vị trí], decor 2-3 món đồ liên quan đến [chủ đề design], không món nào đè lên lịch. Bức ảnh chân thật như được chụp bằng điện thoại, không xóa phông, ánh sáng ban ngày tự nhiên, không bị ám vàng, không chỉnh màu.
+Cận cảnh gần, in ảnh thứ hai lên bìa trắng của tấm lịch ở ảnh thứ nhất, phủ kín bìa, giống 100% với ảnh gốc và không bị thay đổi. Giữ đúng hình dạng cuốn lịch, gáy xoắn và độ dày của ảnh thứ nhất, bìa phẳng không cong góc. Tấm lịch được đặt trên [mặt bàn + vị trí], decor 2-3 món đồ liên quan đến [chủ đề design], không món nào đè lên lịch. Bức ảnh chân thật như được chụp bằng điện thoại, không xóa phông, ánh sáng ban ngày tự nhiên, không bị ám vàng, không chỉnh màu.
 ```
 
 ### 3.2. Bìa sau (`mock-cover.png` + `back.png`)
@@ -55,9 +67,9 @@ Cận cảnh gần, đổi ảnh trên tấm lịch ở ảnh thứ nhất thàn
 Cận cảnh gần, đổi ảnh trên tấm lịch ở ảnh thứ nhất thành ảnh thứ hai (mặt sau của cuốn lịch), giống 100% với ảnh gốc và không bị thay đổi. Bỏ hết hình in và chữ của bìa trước, không ghi thêm chữ nào. Giữ nguyên bối cảnh, góc máy, ánh sáng, vị trí và kích thước tấm lịch của ảnh thứ nhất.
 ```
 
-### 3.3. Tháng đầu tiên (`mock-cover.png` + `m01.png`)
+### 3.3. Tháng đầu tiên (`mock-cover.png` + `lich-mo.jpg` + `m01.png`)
 ```
-Cận cảnh gần, cuốn lịch này được đặt trên chiếc bàn ở ảnh thứ nhất, giữ nguyên mặt bàn và đồ decor. Lịch được mở ra, nằm ngửa để thấy rõ cùng lúc cả 2 trang, gáy xoắn nằm ngang ở giữa, hình in giống 100% ảnh thứ hai: đúng hình, đúng tên tháng [JANUARY] [2027], đúng từng con số ngày và đúng ô. Bỏ hết hình in của bìa. Thấy trọn cả 4 góc cuốn lịch. Bức ảnh chân thật như được chụp bằng điện thoại, không xóa phông, ánh sáng ban ngày tự nhiên, không bị ám vàng, không chỉnh màu.
+Cận cảnh gần, cuốn lịch này được đặt trên chiếc bàn ở ảnh thứ nhất, giữ nguyên mặt bàn và đồ decor. Lịch được mở ra, nằm ngửa để thấy rõ cùng lúc cả 2 trang, gáy xoắn nằm ngang ở giữa, đúng hình dạng, góc nằm và kích thước cuốn lịch mở ở ảnh thứ hai. Hình in phủ kín cả 2 trang, giống 100% ảnh thứ ba: đúng hình, đúng tên tháng [JANUARY] [2027], đúng từng con số ngày và đúng ô. Bỏ hết hình in của bìa. Thấy trọn cả 4 góc cuốn lịch. Bức ảnh chân thật như được chụp bằng điện thoại, không xóa phông, ánh sáng ban ngày tự nhiên, không bị ám vàng, không chỉnh màu.
 ```
 
 ### 3.4. Các tháng còn lại (`mock-01.png` + `m02.png`...)
@@ -71,7 +83,8 @@ Giữ nguyên bối cảnh, góc máy, ánh sáng, vị trí, kích thước cu�
 
 Mở mỗi mockup xem một lần, đặt cạnh design:
 - **Hình và tên tháng phải cùng một tháng.** Lỗi hay gặp: hình của tháng mới nhưng tên tháng còn sót từ ảnh khung (hình và ngày của tháng 6 mà ghi JANUARY).
-- Ngày 1 đúng thứ, ngày cuối đúng số, không thiếu số, không thiếu hàng.
+- **Đọc từng hàng ngày từ đầu tới cuối, so với lịch in ở mục 2.** Ngày 1 đúng thứ, số tăng liên tục, không thiếu số, không thiếu hàng, **không hàng nào bị lặp** (xem `vi-du-thang-4-sai-ngay.jpg`).
+- Chữ nhỏ trong hình in không bị biến dạng (xem `vi-du-bia-sau.jpg`).
 - Bàn, đạo cụ, góc lịch khớp với các mockup khác.
 - Chữ không lật ngược, thấy trọn cuốn lịch.
 - Xóa watermark ngôi sao Gemini (nếu có). Ngôi sao hay nằm đè lên góc phải dưới cuốn lịch, xóa không làm hỏng hình in.
@@ -158,7 +171,8 @@ Video 6 tháng đổi thành `1 2 3`, 12 tháng thành `1 2 3 4 5`.
 |---|---|
 | Hình tháng này nhưng tên tháng của tháng khác | Tạo lại bằng prompt 3.4, ghi rõ tên tháng và năm |
 | Góc lịch mỗi tháng một khác | Dùng `mock-01.png` làm ảnh khung cho mọi tháng sau |
-| Mockup còn hình in của lịch mẫu | Tạo lại bằng prompt 3.1, giữ câu "bỏ hết hình in và chữ cũ" |
+| Hàng ngày bị lặp hoặc thiếu | Tạo lại ảnh tháng đó, ghi thêm số hàng và ngày đầu mỗi hàng vào prompt, ví dụ "đúng 5 hàng, ngày Chủ nhật lần lượt: trống, 4, 11, 18, 25" |
+| Bìa bị cong góc như ảnh mẫu | Giữ câu "bìa phẳng không cong góc" |
 | Sai chữ từ trang thứ 2 trong video | Hạ xuống 2 trang mỗi clip, bỏ hết mô tả nội dung trang |
 | Lật ngang như sách | Giữ nguyên câu "UPWARD over the horizontal center spiral, never sideways like a book" |
 | Lật tháng 1 ra thẳng tháng 6 | Dùng prompt 6.3 |

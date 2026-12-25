@@ -4,7 +4,7 @@
 
 **Muse:** nếu AI đang dùng là Muse thì đọc thêm `HUONG-DAN-VIDEO-POD-MUSE.md` (video áo), chỗ nào file đó ghi khác thì Muse theo file đó. **Grok bot bỏ qua file đó.**
 
-**Lịch xoắn (calendar):** khi làm video lịch, cả Grok bot và Muse đọc thêm `HUONG-DAN-VIDEO-CALENDAR.md`. Số clip, thời lượng và cách tạo mockup lịch theo file đó, các luật còn lại theo file này.
+**Lịch xoắn (calendar): CHỈ khi làm video lịch**, Grok bot và Muse mới đọc `HUONG-DAN-VIDEO-CALENDAR.md` và thư mục `MEDIA-CALENDAR/`. Làm sản phẩm khác thì bỏ qua, không cần đọc. Số clip, thời lượng và cách tạo mockup lịch theo file đó, các luật còn lại theo file này.
 
 > ### ⚠️ LUẬT BẮT BUỘC: LUÔN XOÁ WATERMARK GEMINI
 > **Luôn xoá watermark Gemini dính trong ảnh mockup trước khi tạo video.** Watermark Gemini thường là **ngôi sao lấp lánh 4 cánh nhỏ** (hay ở góc ảnh, nhất là ảnh cận) hoặc **nhãn/chữ "AI"**. **Watermark KHÔNG BAO GIỜ là một phần của design**, không coi là họa tiết, không giữ lại trong video. Kiểm tra mọi ảnh mockup và ảnh cắt trước khi đưa vào làm tham chiếu; xoá bằng ffmpeg `delogo` hoặc inpaint.
