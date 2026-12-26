@@ -204,24 +204,44 @@ SHOT 5 (12–15s, back): Medium shot from behind and slightly to the side, he wa
 ```
 POV một người cầm nguyên tờ poster phẳng (không cuộn) trong ảnh tham chiếu cuối cùng tới nghiêng qua nghiêng lại, sau đó đặt vừa khớp vào khung gỗ, sau đó lấy tấm kính đặt vừa khít lên tiếp vào khung gỗ.
 ```
-- **Không có mockup khung trống:** cảnh đầu tự sáng tạo theo concept trong `CONCEPT.md`, miễn là kích thước poster đồng nhất và không bị biến thành hình vuông.
+- **Không có mockup khung trống:** tự tạo cặp mockup từ design gốc theo mục 6.1 rồi mở bằng cảnh lồng khung như trên, hoặc cảnh đầu tự sáng tạo theo concept trong `CONCEPT.md`, miễn là kích thước poster đồng nhất và không bị biến thành hình vuông.
 - Đầu vào hay gặp: ảnh khung trống trên bàn/tường + ảnh cùng bối cảnh đã có poster trong khung. Dùng cả 2 làm tham chiếu, đồ vật trên bàn giữ đúng vị trí.
 - Luật riêng: kích thước tranh không đổi suốt video; khóa đúng chữ và hình, chép nguyên văn chữ; giữ nguyên đồ vật trên bàn như ảnh user gửi; không ghi tên người thật (tả "exactly as <IMAGE_n>").
 - **Không để dính chữ, số lạ ở góc trên bên phải** (nhất là các cảnh cuối, cảnh camera đổi góc): khóa prompt ở mọi cảnh "poster exactly as reference, no extra text or numbers, top-right corner clean".
 - Unbox poster bắt buộc có cảnh rút cuộn poster ra từ trong ống đựng.
 - **Poster vừa khít khung:** khi đặt tờ poster vào, mép poster khớp đúng lòng khung gỗ như ảnh mockup, không lệch, không thừa thiếu mép, và giữ đúng như vậy ở mọi cảnh sau.
-- **Giữ đúng tỉ lệ và hướng:** poster ngang luôn là hình chữ nhật ngang, poster dọc luôn là hình chữ nhật dọc, đúng tỉ lệ khung như mockup, không bao giờ biến thành hình vuông. Ghi vào prompt: "the framed poster is always a landscape rectangle exactly as <IMAGE_n>, same aspect ratio in every shot, never square".
+- **Giữ đúng tỉ lệ và hướng:** poster ngang luôn là hình chữ nhật ngang, poster dọc luôn là hình chữ nhật dọc, đúng tỉ lệ khung như mockup, không bao giờ biến thành hình vuông. Ghi vào prompt: "the framed poster is always a [landscape / portrait] rectangle exactly as <IMAGE_n>, same aspect ratio in every shot, never square" (poster ngang ghi landscape, poster dọc ghi portrait).
 - **Ghép 2 source (bắt buộc với poster 18s):** cắt bỏ 1–2s đầu mỗi source, hard cut, cùng 1080×1920 và fps, tổng đúng 18s, màu các đoạn khớp nhau.
 - **Cách làm poster 18s:** làm 2 source, mỗi source 11s có 3 cảnh (cảnh đầu viết 5s). Cắt 2s đầu mỗi source để được 6 cảnh x 3s = đúng 18s, hard cut. Source A: lồng poster vào khung (có đặt kính) → khung có poster → cận poster. Source B: nhấc khung → mang đi → cảnh kết (kệ phòng ngủ, tựa sofa, treo tường… theo brief).
 - **Nhiều cặp mockup một lúc (khung trống + khung có poster):** Leader ghép cặp theo đúng bối cảnh (cùng mặt bàn/sàn, cùng đồ vật, cùng vị trí), kiểm tra bằng ảnh ghép cạnh nhau, rồi để mỗi cặp vào một thư mục riêng tên `mockup_empty.png` + `mockup_poster.png`. Creator chỉ dùng cặp trong đúng thư mục được giao, không lấy ảnh thư mục khác.
 - **Chữ ký nhỏ và quote phải đọc được:** cắt riêng ảnh cận chữ ký / dòng quote (phóng lanczos x2 + unsharp) làm tham chiếu; ở cảnh rộng AI hay vẽ lại chữ ký gần giống chứ không khớp nét, nên luôn có ít nhất 1 cảnh cận chữ ký rõ nét. Ánh phản chiếu trên kính không được che chữ hay chữ ký; cảnh quay sát không được cắt mất mép quote.
 
-### 6.1. Làm ảnh mockup poster tĩnh (khi user yêu cầu ảnh, không phải video)
-- Poster mặc định **nhỏ, cầm vừa tay, 12x8 inch**, trừ khi user dặn kích thước khác.
-- Poster phải **hiện trọn vẹn 100%** trong khung: dán nguyên ảnh poster đúng tỉ lệ gốc, không crop, không cắt mép, khung và đồ decor không che chữ, chữ ký hay hình.
-- Ảnh xuất **khung dọc 9:16 (1080×1920)** dù poster nằm ngang.
-- Giao **dạng file chất lượng cao** (gói zip) để user tải, không chỉ ảnh xem trước.
-- Ảnh như chụp điện thoại, cân bằng trắng trung tính, không ám vàng, không xóa phông. Mỗi ảnh đổi decor/bối cảnh phụ một chút.
+### 6.1. Tạo ảnh mockup poster (khi user yêu cầu ảnh, hoặc chỉ gửi design gốc để làm video)
+**Yêu cầu chung**
+- Đầu vào chỉ cần ảnh design poster gốc, không cần ảnh nhân vật.
+- Poster mặc định **nhỏ, cầm vừa tay, 12x8 inch** (poster dọc là 8x12 inch), trừ khi user dặn kích thước khác.
+- Poster phải **hiện trọn vẹn 100%** trong khung: giữ nguyên ảnh poster đúng tỉ lệ gốc, không crop, không kéo giãn, không cắt mép, khung và đồ decor không che chữ, chữ ký hay hình.
+- Ảnh xuất **khung dọc 9:16 (1080×1920)** dù poster dọc hay ngang. **9:16 là tỉ lệ của ảnh, không phải của poster**, không ép poster thành 9:16.
+- **Cận cảnh góc 90 độ, từ trên nhìn thẳng xuống.** Khung gỗ mỏng màu đen nằm ngửa trên mặt phẳng, không treo.
+- Bối cảnh hiện đại, tông xám đậm (ga giường, sofa vải...), nền sạch, decor 2–3 món (nến thơm không thắp, tách trà, kính mắt...).
+- Ảnh như chụp điện thoại, ánh sáng ban ngày tự nhiên, cân bằng trắng trung tính, không ám vàng, không xóa phông.
+- Tạo 2 bối cảnh, mỗi bối cảnh 4 ảnh để chọn, mỗi ảnh đổi vị trí decor một chút.
+- User yêu cầu ảnh thì giao **dạng file chất lượng cao** (gói zip) để user tải, không chỉ ảnh xem trước.
+
+**Bước 1. Ảnh khung có poster** (tham chiếu: design gốc, aspect ratio 9:16). Poster ngang chọn landscape và 12x8, poster dọc chọn portrait và 8x12:
+```
+Top-down 90 degree close-up, realistic phone photo. The exact provided poster artwork, unchanged, sits in a thin black wooden frame lying face up on [a dark gray bedsheet in a modern bedroom / a dark gray fabric sofa in a modern living room]. The poster is a small [landscape 12x8 inch / portrait 8x12 inch] rectangle, exact same aspect ratio as the original artwork, fully visible, fits the frame opening edge to edge, not cropped, not stretched, never square. Decor: unlit scented candle, tea cup, eyeglasses nearby, [candle left, tea cup right, glasses above], nothing covers the poster. Clean background, minimal details. Real natural daylight, neutral white balance, no color grading, no yellow or orange tint, no background blur. No text changes, no extra text, no watermark. Output image is vertical 9:16.
+```
+Để ra ảnh khác nhau, đổi phần vị trí decor: "candle and tea cup clustered near the bottom, glasses to the side", "decor arranged neatly around the frame".
+
+**Bước 2. Ảnh khung trống** cho cảnh lồng khung (tham chiếu: đúng ảnh vừa tạo ở bước 1):
+```
+Xóa hoàn toàn bức ảnh bên trong khung, giữ nguyên khung gỗ mỏng màu đen, không có kính, không có ảnh bên trong (khung trống hoàn toàn). Giữ nguyên kích thước, tỉ lệ, vị trí khung và toàn bộ bối cảnh xung quanh: [ga trải giường xám đậm / sofa vải xám đậm], nến thơm, tách trà, kính mắt, góc 90 độ, ánh sáng và bố cục y hệt ảnh gốc. Ảnh chân thật như chụp bằng điện thoại.
+```
+
+**Bước 3. Soát trước khi làm video:** poster đúng hướng, đúng tỉ lệ design gốc, vừa khít khung; chữ và chữ ký giống design; decor không che poster; khung trống không còn sót họa tiết, không có kính; hai ảnh trùng vị trí khung và decor; không watermark. Sai ảnh nào tạo lại ảnh đó. Đạt thì lưu thành cặp `mockup_empty.png` + `mockup_poster.png`.
+
+**Dùng cho video:** tham chiếu gồm design gốc, ảnh khung trống và ảnh khung có poster (để cuối cùng). Vẫn làm 18s, 6 cảnh theo mục 6. Cảnh kết (tựa sofa, treo tường, đặt lên kệ...) bot tự tạo, không cần mockup riêng, miễn kích thước, tỉ lệ poster và khung không đổi.
 
 ---
 
